@@ -33,8 +33,8 @@ This runs the React UI, FastAPI backend, and MongoDB in one go.
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/agolla2/Langraph_Sql_NLP.git
-cd Langraph_Sql_NLP
+git clone https://github.com/yasaswi04/LangGraph_SQL_Assistant.git
+cd LangGraph_SQL_Assistant
 ```
 
 
@@ -96,8 +96,8 @@ Use this if you prefer not to use Docker or want to develop on the codebase.
 ### Step 1: Clone and go to the project folder
 
 ```bash
-git clone https://github.com/agolla2/Langraph_Sql_NLP.git
-cd Langraph_Sql_NLP
+git clone https://github.com/yasaswi04/LangGraph_SQL_Assistant.git
+cd LangGraph_SQL_Assistant
 ```
 
 ### Step 2: Python environment and dependencies
