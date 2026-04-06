@@ -1,0 +1,52 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+.eggs
+*.egg
+.venv
+venv
+env
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Cursor
+.cursor
+
+# Frontend node_modules (handled separately)
+frontend/node_modules
+frontend/dist
+
+# Database (will be created fresh)
+database/*.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Test files
+tests
+__tests__
+*.test.py
+
+# Documentation
+*.md
+!README.md
+
+# Misc
+.DS_Store
+Thumbs.db
